@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills &amp; Learning | Shreyash Potne</title>
+  <meta name="description" content="Programming languages and technical skills — C, Python, Web fundamentals, and tools.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-enter">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb ambient-orb--1" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--2" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Shared SVG gradient definition for radial progress rings -->
+  <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
+    <defs>
+      <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#38bdf8"/>
+        <stop offset="55%" stop-color="#818cf8"/>
+        <stop offset="100%" stop-color="#34d399"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">SP</span>
+        <span>Shreyash Potne</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link active">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Technical Stack</span>
+        <h1 class="reveal" style="--delay:80ms;">Skills Built Through <span class="gradient-text">Daily Practice.</span></h1>
+        <p class="reveal" style="--delay:150ms;">
+          Focused first on deep fundamentals in <strong>C</strong> and <strong>Python</strong>, complemented by clean web basics and modern developer tools.
+        </p>
+      </div>
+    </section>
+
+    <!-- Animated Radial Rings -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="ring-grid">
+          <div class="card ring-card reveal" style="--delay:0ms;">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 112 112">
+                <circle class="ring-bg" cx="56" cy="56" r="46"/>
+                <circle class="ring-progress" cx="56" cy="56" r="46" data-percent="75"/>
+              </svg>
+              <div class="ring-pct">75%</div>
+            </div>
+            <h3>C Language</h3>
+            <p>Core Logic &amp; Memory</p>
+          </div>
+
+          <div class="card ring-card reveal" style="--delay:80ms;">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 112 112">
+                <circle class="ring-bg" cx="56" cy="56" r="46"/>
+                <circle class="ring-progress" cx="56" cy="56" r="46" data-percent="70"/>
+              </svg>
+              <div class="ring-pct">70%</div>
+            </div>
+            <h3>Python</h3>
+            <p>Scripting &amp; Problem Solving</p>
+          </div>
+
+          <div class="card ring-card reveal" style="--delay:160ms;">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 112 112">
+                <circle class="ring-bg" cx="56" cy="56" r="46"/>
+                <circle class="ring-progress" cx="56" cy="56" r="46" data-percent="65"/>
+              </svg>
+              <div class="ring-pct">65%</div>
+            </div>
+            <h3>HTML / CSS</h3>
+            <p>Responsive Interfaces</p>
+          </div>
+
+          <div class="card ring-card reveal" style="--delay:240ms;">
+            <div class="ring-wrap">
+              <svg viewBox="0 0 112 112">
+                <circle class="ring-bg" cx="56" cy="56" r="46"/>
+                <circle class="ring-progress" cx="56" cy="56" r="46" data-percent="80"/>
+              </svg>
+              <div class="ring-pct">80%</div>
+            </div>
+            <h3>Consistency</h3>
+            <p>Daily Study &amp; Discipline</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Topic Breakdown -->
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card card-interactive reveal reveal-left">
+          <div class="resume-block-title">C Programming Concepts</div>
+          <h3 style="margin-bottom:18px;">Structured Programming Foundation</h3>
+          <div class="skill-row">
+            <div class="skill-label"><span>Variables, Operators &amp; Control Flow</span><span>88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Loops, Functions &amp; Recursion</span><span>80%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Arrays, Strings &amp; Matrices</span><span>74%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="74"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Pointers, Structs &amp; File I/O</span><span>60%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="60"></div></div>
+          </div>
+        </div>
+
+        <div class="card card-interactive reveal reveal-right">
+          <div class="resume-block-title">Python Concepts</div>
+          <h3 style="margin-bottom:18px;">Expressive Problem Solving &amp; Tools</h3>
+          <div class="skill-row">
+            <div class="skill-label"><span>Syntax, Loops &amp; Functions</span><span>82%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Lists, Tuples, Sets &amp; Dictionaries</span><span>74%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="74"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>File Handling &amp; Modules</span><span>64%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="64"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>OOP Basics &amp; Automation Scripts</span><span>55%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="55"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools & Interactive Snippet Lab -->
+    <section class="section section--compact">
+      <div class="container resume-preview-grid" style="align-items:start;">
+        <div class="card reveal reveal-left">
+          <div class="resume-block-title">Tools &amp; Workflow</div>
+          <h3 style="margin-bottom:16px;">Environment I Code In</h3>
+          <div class="tags" style="margin-bottom:24px;">
+            <span class="tag">VS Code</span>
+            <span class="tag tag--emerald">GCC / MinGW</span>
+            <span class="tag tag--indigo">Python 3</span>
+            <span class="tag tag--neutral">Git &amp; GitHub</span>
+            <span class="tag tag--neutral">Windows Terminal</span>
+            <span class="tag tag--neutral">Chrome DevTools</span>
+          </div>
+
+          <div class="resume-block-title">Currently Learning Roadmap</div>
+          <ul style="margin-left:18px; color:var(--text-secondary); display:grid; gap:10px;">
+            <li><strong>Step 1:</strong> Deep mastery of C pointers, dynamic memory &amp; structured problem solving.</li>
+            <li><strong>Step 2:</strong> Python OOP, error handling, and small productivity scripts.</li>
+            <li><strong>Step 3:</strong> Data Structures &amp; Algorithms (Arrays, Linked Lists, Stacks, Queues).</li>
+            <li><strong>Step 4:</strong> Consistent GitHub commits &amp; collaborative engineering projects.</li>
+          </ul>
+        </div>
+
+        <div class="code-window reveal reveal-right" data-code-window>
+          <div class="code-header">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot window-dot--r"></span>
+              <span class="window-dot window-dot--y"></span>
+              <span class="window-dot window-dot--g"></span>
+            </div>
+            <div class="code-tabs">
+              <button class="code-tab active" data-target="skill-code-c" type="button">fibonacci.c</button>
+              <button class="code-tab" data-target="skill-code-py" type="button">fibonacci.py</button>
+            </div>
+            <button class="code-copy-btn" type="button">Copy</button>
+          </div>
+          <div class="code-body">
+            <pre class="code-panel active" id="skill-code-c"><code><span class="tok-inc">#include &lt;stdio.h&gt;</span>
+
+<span class="tok-kw">int</span> <span class="tok-fn">main</span>(<span class="tok-kw">void</span>) {
+    <span class="tok-kw">int</span> n = <span class="tok-num">10</span>, a = <span class="tok-num">0</span>, b = <span class="tok-num">1</span>, next;
+    <span class="tok-fn">printf</span>(<span class="tok-str">"Fibonacci: "</span>);
+    <span class="tok-kw">for</span> (<span class="tok-kw">int</span> i = <span class="tok-num">0</span>; i &lt; n; i++) {
+        <span class="tok-fn">printf</span>(<span class="tok-str">"%d "</span>, a);
+        next = a + b;
+        a = b;
+        b = next;
+    }
+    <span class="tok-kw">return</span> <span class="tok-num">0</span>;
+}</code></pre>
+            <pre class="code-panel" id="skill-code-py"><code><span class="tok-kw">def</span> <span class="tok-fn">fibonacci</span>(n=<span class="tok-num">10</span>):
+    a, b = <span class="tok-num">0</span>, <span class="tok-num">1</span>
+    result = []
+    <span class="tok-kw">for</span> _ <span class="tok-kw">in</span> <span class="tok-fn">range</span>(n):
+        result.append(a)
+        a, b = b, a + b
+    <span class="tok-kw">return</span> result
+
+<span class="tok-fn">print</span>(<span class="tok-str">"Fibonacci:"</span>, <span class="tok-fn">fibonacci</span>(<span class="tok-num">10</span>))</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card cta-banner reveal">
+          <h2>See These Skills in <span class="gradient-text">Action</span></h2>
+          <p>Browse the mini-projects and academic builds where I apply C, Python, and web fundamentals.</p>
+          <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">SP</span>
+          <span>Shreyash Potne</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Shreyash Potne &bull; D. Y. Patil Innovation and Engineering, Varale</span>
+        <span>Built with hard work, code &amp; consistency.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/owner-edit.js"></script>
+</body>
+</html>

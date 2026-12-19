@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Shreyash Potne — Engineering Portfolio</title>
+  <meta name="description" content="Academic and practice projects built using C, Python, and Web technologies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-enter">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb ambient-orb--1" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--2" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">SP</span>
+        <span>Shreyash Potne</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Work &amp; Labs</span>
+        <h1 class="reveal" style="--delay:80ms;">Projects Built to <span class="gradient-text">Learn &amp; Grow.</span></h1>
+        <p class="reveal" style="--delay:150ms;">
+          Every small project sharpens real engineering intuition. Filter by language or click any card to inspect what I built and learned.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button">All Projects (6)</button>
+          <button class="filter-btn" data-filter="c" type="button">C Language</button>
+          <button class="filter-btn" data-filter="python" type="button">Python</button>
+          <button class="filter-btn" data-filter="web" type="button">Web Dev</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- Project 1 -->
+          <article class="card card-interactive project-card reveal"
+            data-category="c"
+            data-title="Student Grade Manager"
+            data-badge="C Console Application"
+            data-desc="A menu-driven C program to store student records, compute total/average marks, assign letter grades, and display formatted performance summaries."
+            data-points="Uses C structs and arrays to manage multiple student profiles cleanly|Implements input validation and automated percentage/grade logic|Supports searching records by roll number and sorting class rankings"
+            data-tags="C, Structs, Arrays, Functions"
+            data-github="https://github.com/shreyash-0311">
+            <div class="project-banner project-banner--c">
+              <span class="project-banner-code">01 // main.c</span>
+              <span class="project-banner-title">Grade Manager</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Grade Manager</h3>
+              <p>Menu-driven console tool to record student marks, calculate GPAs/percentages, and sort class rankings in C.</p>
+              <div class="tags">
+                <span class="tag">C</span>
+                <span class="tag tag--neutral">Structs</span>
+                <span class="tag tag--neutral">Arrays</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-primary btn-sm" data-open-project type="button">View Details</button>
+                <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener" class="mono" style="font-size:0.82rem; color:var(--accent-cyan);">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card card-interactive project-card reveal" style="--delay:70ms;"
+            data-category="python"
+            data-title="Habit & Consistency Tracker"
+            data-badge="Python CLI Tool"
+            data-desc="A lightweight Python tracker designed to log daily study habits, track coding streaks, and print weekly consistency percentages."
+            data-points="Persists daily streak logs cleanly inside local JSON/CSV storage|Calculates current streak, best streak, and completion rate|Built to reinforce daily coding discipline and file I/O mastery"
+            data-tags="Python, JSON, File I/O, CLI"
+            data-github="https://github.com/shreyash-0311">
+            <div class="project-banner project-banner--py">
+              <span class="project-banner-code">02 // tracker.py</span>
+              <span class="project-banner-title">Habit Tracker</span>
+            </div>
+            <div class="project-body">
+              <h3>Habit &amp; Consistency Tracker</h3>
+              <p>Command-line Python app that tracks daily coding streaks and displays weekly consistency reports.</p>
+              <div class="tags">
+                <span class="tag tag--emerald">Python</span>
+                <span class="tag tag--neutral">File I/O</span>
+                <span class="tag tag--neutral">JSON</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-primary btn-sm" data-open-project type="button">View Details</button>
+                <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener" class="mono" style="font-size:0.82rem; color:var(--accent-cyan);">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card card-interactive project-card reveal" style="--delay:140ms;"
+            data-category="web"
+            data-title="Personal Animated Portfolio"
+            data-badge="Multi-Page Web App"
+            data-desc="This 6-page responsive portfolio website featuring a printable resume, animated particle background, dark/light theme switcher, and interactive code snippets."
+            data-points="Built with semantic HTML5, custom CSS design tokens, and vanilla ES6 JS|Includes 6 interconnected pages with smooth scroll reveals and 3D tilt cards|Dedicated @media print resume layout for instant PDF export"
+            data-tags="HTML5, CSS3, JavaScript, Responsive"
+            data-github="https://github.com/shreyash-0311">
+            <div class="project-banner project-banner--web">
+              <span class="project-banner-code">03 // index.html</span>
+              <span class="project-banner-title">Portfolio Site</span>
+            </div>
+            <div class="project-body">
+              <h3>Personal Animated Portfolio</h3>
+              <p>A 6-page responsive portfolio &amp; printable resume website with dark/light mode and smooth scroll animations.</p>
+              <div class="tags">
+                <span class="tag tag--indigo">HTML/CSS</span>
+                <span class="tag tag--neutral">JavaScript</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-primary btn-sm" data-open-project type="button">View Details</button>
+                <a href="index.html" class="mono" style="font-size:0.82rem; color:var(--accent-cyan);">Live &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card card-interactive project-card reveal"
+            data-category="c"
+            data-title="Matrix Operations Calculator"
+            data-badge="C Math Utility"
+            data-desc="A modular C program for performing matrix addition, subtraction, multiplication, and transpose calculations with clear dimensional validation."
+            data-points="Implements 2D array traversal and nested loop optimization|Validates matrix dimensions before executing multiplication|Clean formatted terminal output for academic lab verification"
+            data-tags="C, 2D Arrays, Algorithms"
+            data-github="https://github.com/shreyash-0311">
+            <div class="project-banner project-banner--c">
+              <span class="project-banner-code">04 // matrix.c</span>
+              <span class="project-banner-title">Matrix Engine</span>
+            </div>
+            <div class="project-body">
+              <h3>Matrix Operations Calculator</h3>
+              <p>Performs addition, multiplication, and transpose on dynamic matrix sizes with clean dimension checks.</p>
+              <div class="tags">
+                <span class="tag">C</span>
+                <span class="tag tag--neutral">2D Arrays</span>
+                <span class="tag tag--neutral">Math</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-primary btn-sm" data-open-project type="button">View Details</button>
+                <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener" class="mono" style="font-size:0.82rem; color:var(--accent-cyan);">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="card card-interactive project-card reveal" style="--delay:70ms;"
+            data-category="python"
+            data-title="Smart Password Generator"
+            data-badge="Python Security Script"
+            data-desc="Generates strong randomized passwords with customizable length, symbols, digits, and uppercase rules, plus a basic strength score estimator."
+            data-points="Uses Python's built-in secrets/random utilities for reliable generation|Evaluates character variety and entropy-style length checks|Offers clean CLI prompts and optional clipboard-ready formatting"
+            data-tags="Python, Strings, CLI, Logic"
+            data-github="https://github.com/shreyash-0311">
+            <div class="project-banner project-banner--py">
+              <span class="project-banner-code">05 // passgen.py</span>
+              <span class="project-banner-title">PassGen CLI</span>
+            </div>
+            <div class="project-body">
+              <h3>Smart Password Generator</h3>
+              <p>Customizable Python utility that creates strong passwords and scores their strength in the terminal.</p>
+              <div class="tags">
+                <span class="tag tag--emerald">Python</span>
+                <span class="tag tag--neutral">Logic</span>
+                <span class="tag tag--neutral">CLI</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-primary btn-sm" data-open-project type="button">View Details</button>
+                <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener" class="mono" style="font-size:0.82rem; color:var(--accent-cyan);">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="card card-interactive project-card reveal" style="--delay:140ms;"
+            data-category="c python"
+            data-title="Number Guessing & Logic Lab"
+            data-badge="C & Python Dual Build"
+            data-desc="Classic algorithmic guessing game implemented in both C and Python to compare syntax, runtime behavior, loops, and binary-search style hints."
+            data-points="Compares procedural C code side-by-side with idiomatic Python|Tracks attempt count, high scores, and adaptive difficulty tiers|Demonstrates clear control-flow and error-handling practice"
+            data-tags="C, Python, Problem Solving"
+            data-github="https://github.com/shreyash-0311">
+            <div class="project-banner project-banner--c">
+              <span class="project-banner-code">06 // guess.c &amp; .py</span>
+              <span class="project-banner-title">Dual Logic Lab</span>
+            </div>
+            <div class="project-body">
+              <h3>Number Guessing &amp; Logic Lab</h3>
+              <p>Built side-by-side in C and Python to compare syntax, loops, conditionals, and hint algorithms.</p>
+              <div class="tags">
+                <span class="tag">C</span>
+                <span class="tag tag--emerald">Python</span>
+                <span class="tag tag--neutral">Logic</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn btn-primary btn-sm" data-open-project type="button">View Details</button>
+                <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener" class="mono" style="font-size:0.82rem; color:var(--accent-cyan);">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card cta-banner reveal">
+          <h2>More Projects Coming <span class="gradient-text">Soon.</span></h2>
+          <p>&ldquo;Small projects completed consistently build an unstoppable portfolio.&rdquo; Check out my GitHub or reach out to collaborate.</p>
+          <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Close modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <span class="eyebrow" id="modal-badge" style="margin-bottom:10px;">Project</span>
+      <h2 id="modal-title" style="font-family:var(--font-display); font-size:1.75rem; margin-bottom:12px;">Project Title</h2>
+      <p id="modal-desc" style="color:var(--text-secondary); margin-bottom:16px;"></p>
+      <ul class="modal-list" id="modal-points"></ul>
+      <div class="tags" id="modal-tags" style="margin-bottom:24px;"></div>
+      <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener" class="btn btn-primary btn-sm" id="modal-github">View Source on GitHub</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">SP</span>
+          <span>Shreyash Potne</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Shreyash Potne &bull; D. Y. Patil Innovation and Engineering, Varale</span>
+        <span>Built with hard work, code &amp; consistency.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/owner-edit.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shreyash Potne | Portfolio &amp; Resume</title>s
+  <meta name="description" content="Personal portfolio and resume of a First-Year Engineering Student at D. Y. Patil Innovation and Engineering, Varale, learning C and Python.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-enter">
+  <!-- Ambient Animated Layers -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb ambient-orb--1" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--2" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--3" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">SP</span>
+        <span>Shreyash Potne</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill reveal">
+            <span class="status-dot"></span>
+            First-Year Engineering Student &bull; Open to Learning &amp; Collaboration
+          </div>
+
+          <h1 class="hero-title reveal" style="--delay: 80ms;">
+            Hi, I&rsquo;m <span class="gradient-text">Shreyash Potne</span>
+          </h1>
+
+          <div class="hero-role reveal" style="--delay: 140ms;">
+            <span>&gt;&nbsp;</span>
+            <span id="typed-role">First-Year Engineering Student</span>
+            <span class="typed-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-desc reveal" style="--delay: 200ms;">
+            A dedicated first-year student at <strong>D. Y. Patil Innovation and Engineering, Varale</strong>.
+            I am building strong programming foundations in <strong>C</strong> and <strong>Python</strong>,
+            sharpening my problem-solving logic through consistent daily practice, and crafting clean, modern software step by step.
+          </p>
+
+          <div class="hero-cta reveal" style="--delay: 260ms;">
+            <a href="#home-resume" class="btn btn-primary">
+              View Resume Summary
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+            </a>
+            <a href="resume.html" class="btn btn-secondary">
+              Full Printable Resume
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </a>
+            <a href="contact.html" class="btn btn-secondary">Let&rsquo;s Connect</a>
+          </div>
+
+          <div class="hero-stats reveal" style="--delay: 320ms;">
+            <div class="stat-box">
+              <div class="stat-value" data-count="2" data-suffix="+">2+</div>
+              <div class="stat-label">Core Languages</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" data-count="6" data-suffix="+">6+</div>
+              <div class="stat-label">Mini Projects</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value" data-count="100" data-suffix="%">100%</div>
+              <div class="stat-label">Consistency Focus</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portrait Column -->
+        <div class="portrait-stage reveal reveal-scale" style="--delay: 180ms;">
+          <div class="portrait-badge portrait-badge--top">
+            <span class="badge-chip badge-chip--c">C</span>
+            <span>Core Logic</span>
+          </div>
+
+          <div class="portrait-ring">
+            <div class="portrait-inner">
+              <img src="assets/images/profile.jpg" alt="Portrait of Shreyash Potne, Engineering Student at D. Y. Patil Innovation and Engineering, Varale">
+            </div>
+          </div>
+
+          <div class="portrait-badge portrait-badge--mid">
+            <span class="badge-chip badge-chip--py">Py</span>
+            <span>Automation</span>
+          </div>
+
+          <div class="portrait-badge portrait-badge--bottom">
+            <span class="badge-chip badge-chip--edu">FY</span>
+            <span>D. Y. Patil, Varale</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scrolling Work & Consistency Quotes Marquee -->
+    <section class="quote-marquee" aria-label="Motivational quotes on work and consistency">
+      <div class="marquee-track">
+        <span class="marquee-item"><strong>Consistency</strong> turns average effort into extraordinary results <span class="marquee-sep">&#10022;</span></span>
+        <span class="marquee-item">Show up, write code, learn something new — <strong>every single day</strong> <span class="marquee-sep">&#10022;</span></span>
+        <span class="marquee-item"><strong>Hard work</strong> beats talent when talent doesn&rsquo;t work hard <span class="marquee-sep">&#10022;</span></span>
+        <span class="marquee-item">Discipline is choosing <strong>progress</strong> over excuses <span class="marquee-sep">&#10022;</span></span>
+        <!-- Duplicated for seamless infinite loop -->
+        <span class="marquee-item" aria-hidden="true"><strong>Consistency</strong> turns average effort into extraordinary results <span class="marquee-sep">&#10022;</span></span>
+        <span class="marquee-item" aria-hidden="true">Show up, write code, learn something new — <strong>every single day</strong> <span class="marquee-sep">&#10022;</span></span>
+        <span class="marquee-item" aria-hidden="true"><strong>Hard work</strong> beats talent when talent doesn&rsquo;t work hard <span class="marquee-sep">&#10022;</span></span>
+        <span class="marquee-item" aria-hidden="true">Discipline is choosing <strong>progress</strong> over excuses <span class="marquee-sep">&#10022;</span></span>
+      </div>
+    </section>
+
+    <!-- Resume Snapshot Section on Home Page -->
+    <section class="section" id="home-resume">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Resume Snapshot</span>
+          <h2 class="section-title">Career Profile &amp; <span class="gradient-text">Academic Resume</span></h2>
+          <p class="section-subtitle">A quick executive view of my education, programming journey, and core strengths — right here on the home page.</p>
+        </div>
+
+        <div class="resume-preview-grid">
+          <div class="card card-interactive reveal reveal-left">
+            <div class="resume-block-title">01 &bull; Education &amp; Career Focus</div>
+            <div class="resume-mini-item">
+              <h4>Bachelor of Engineering / Technology — First Year</h4>
+              <div class="resume-mini-meta">D. Y. Patil Innovation and Engineering, Varale &bull; Present</div>
+              <p>Building strong fundamentals in engineering mathematics, structured programming, computational thinking, and practical lab development.</p>
+            </div>
+            <div class="resume-mini-item">
+              <h4>Career Objective</h4>
+              <div class="resume-mini-meta">Software Engineering &amp; Problem Solving</div>
+              <p>Motivated first-year engineering student focused on mastering <strong>C</strong> and <strong>Python</strong>, practicing data structures and logical problem solving consistently, and contributing to impactful real-world projects.</p>
+            </div>
+            <div class="resume-mini-item">
+              <h4>Hands-On Learning Highlights</h4>
+              <div class="resume-mini-meta">Daily Practice &amp; Academic Labs</div>
+              <p>Developing console applications in C (arrays, pointers, functions, file handling), Python automation &amp; logic scripts, and clean responsive web interfaces.</p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:22px;">
+              <a href="resume.html" class="btn btn-primary btn-sm">Open Full Resume Page</a>
+              <a href="resume.html#print" class="btn btn-secondary btn-sm">Download / Print PDF</a>
+            </div>
+          </div>
+
+          <div class="card card-interactive reveal reveal-right">
+            <div class="resume-block-title">02 &bull; Skills, Tools &amp; Strengths</div>
+            <div class="skill-row">
+              <div class="skill-label"><span>C Programming</span><span>75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Python</span><span>70%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>HTML5 &amp; CSS3</span><span>65%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Logic &amp; Problem Solving</span><span>78%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+
+            <div class="resume-block-title" style="margin-top:26px;">03 &bull; Technical Stack</div>
+            <div class="tags" style="margin-bottom:22px;">
+              <span class="tag">C</span>
+              <span class="tag tag--emerald">Python</span>
+              <span class="tag tag--indigo">HTML / CSS</span>
+              <span class="tag tag--neutral">Git &amp; GitHub</span>
+              <span class="tag tag--neutral">VS Code</span>
+              <span class="tag tag--neutral">CLI / Terminal</span>
+            </div>
+
+            <div class="resume-block-title">04 &bull; Core Work Ethic</div>
+            <div class="tags">
+              <span class="tag tag--emerald">Consistent Learner</span>
+              <span class="tag">Disciplined</span>
+              <span class="tag tag--indigo">Team Player</span>
+              <span class="tag tag--neutral">Curiosity-Driven</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Code Showcase (C & Python) -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="resume-preview-grid" style="align-items:center;">
+          <div class="reveal reveal-left">
+            <span class="eyebrow">Code Philosophy</span>
+            <h2 class="section-title">Learning the Craft in <span class="gradient-text">C &amp; Python</span></h2>
+            <p class="section-subtitle" style="margin-bottom:22px;">
+              C teaches me how computers think under the hood — memory, logic, and performance. Python empowers me to prototype ideas quickly and write expressive, clean solutions.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+              <a href="skills.html" class="btn btn-primary btn-sm">Explore Skills &amp; Roadmap</a>
+              <a href="projects.html" class="btn btn-secondary btn-sm">Browse Projects</a>
+            </div>
+          </div>
+
+          <div class="code-window reveal reveal-right" data-code-window>
+            <div class="code-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="window-dot window-dot--r"></span>
+                <span class="window-dot window-dot--y"></span>
+                <span class="window-dot window-dot--g"></span>
+              </div>
+              <div class="code-tabs">
+                <button class="code-tab active" data-target="home-code-c" type="button">consistency.c</button>
+                <button class="code-tab" data-target="home-code-py" type="button">consistency.py</button>
+              </div>
+              <button class="code-copy-btn" type="button">Copy</button>
+            </div>
+            <div class="code-body">
+              <pre class="code-panel active" id="home-code-c"><code><span class="tok-inc">#include &lt;stdio.h&gt;</span>
+
+<span class="tok-kw">int</span> <span class="tok-fn">main</span>(<span class="tok-kw">void</span>) {
+    <span class="tok-kw">int</span> day, mastery = <span class="tok-num">0</span>;
+    <span class="tok-cm">// Small focused effort, every single day</span>
+    <span class="tok-kw">for</span> (day = <span class="tok-num">1</span>; day &lt;= <span class="tok-num">365</span>; day++) {
+        mastery += <span class="tok-num">1</span>;
+    }
+    <span class="tok-fn">printf</span>(<span class="tok-str">"Consistency level: %d%%\n"</span>, mastery);
+    <span class="tok-kw">return</span> <span class="tok-num">0</span>;
+}</code></pre>
+              <pre class="code-panel" id="home-code-py"><code><span class="tok-kw">def</span> <span class="tok-fn">daily_growth</span>(days=<span class="tok-num">365</span>, rate=<span class="tok-num">0.01</span>):
+    <span class="tok-str">"""Compound your skills with work &amp; consistency."""</span>
+    skill = <span class="tok-num">1.0</span>
+    <span class="tok-kw">for</span> _ <span class="tok-kw">in</span> <span class="tok-fn">range</span>(days):
+        skill *= (<span class="tok-num">1</span> + rate)
+    <span class="tok-kw">return</span> <span class="tok-fn">round</span>(skill, <span class="tok-num">2</span>)
+
+<span class="tok-fn">print</span>(<span class="tok-str">f"1% better daily = {daily_growth()}x growth!"</span>)</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quote Carousel -->
+    <section class="section">
+      <div class="container">
+        <div class="card quote-spotlight reveal reveal-scale">
+          <span class="eyebrow" style="margin-bottom:20px;">Work &amp; Consistency</span>
+          <p class="quote-text" id="quote-text"></p>
+          <div class="quote-meta" id="quote-author"></div>
+          <div class="quote-controls">
+            <button class="icon-btn" id="quote-prev" type="button" aria-label="Previous quote">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="quote-dots" id="quote-dots"></div>
+            <button class="icon-btn" id="quote-next" type="button" aria-label="Next quote">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Pages Grid -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Explore Portfolio</span>
+          <h2 class="section-title">Everything About My <span class="gradient-text">Journey</span></h2>
+        </div>
+
+        <div class="grid-3">
+          <a href="about.html" class="card card-interactive reveal" style="--delay:0ms;">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+            </div>
+            <h3>About &amp; Story</h3>
+            <p>My first-year journey at D. Y. Patil Innovation and Engineering, Varale, and the discipline that fuels my growth.</p>
+          </a>
+          <a href="skills.html" class="card card-interactive reveal" style="--delay:90ms;">
+            <div class="feature-icon feature-icon--emerald">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Skills &amp; Labs</h3>
+            <p>Animated progress breakdown for C, Python, web fundamentals, tools, and my active learning roadmap.</p>
+          </a>
+          <a href="projects.html" class="card card-interactive reveal" style="--delay:180ms;">
+            <div class="feature-icon feature-icon--indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            </div>
+            <h3>Projects Showcase</h3>
+            <p>Filterable C, Python, and Web mini-projects with interactive modal details and technical takeaways.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section">
+      <div class="container">
+        <div class="card cta-banner reveal">
+          <h2>Always Learning. Always <span class="gradient-text">Building.</span></h2>
+          <p>Looking to connect with fellow students, mentors, developers, or collaborators? Reach out via Email, GitHub, LinkedIn, or Instagram.</p>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:14px;">
+            <a href="contact.html" class="btn btn-primary">Contact Me</a>
+            <a href="resume.html" class="btn btn-secondary">View Full Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">SP</span>
+          <span>Shreyash Potne</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Shreyash Potne &bull; D. Y. Patil Innovation and Engineering, Varale</span>
+        <span>Built with hard work, code &amp; consistency.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/owner-edit.js"></script>
+</body>
+</html>

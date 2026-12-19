@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Shreyash Potne — Engineering Portfolio</title>
+  <meta name="description" content="Printable resume of Shreyash Potne, First-Year Engineering Student at D. Y. Patil Innovation and Engineering, Varale.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-enter">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-orb ambient-orb--1" aria-hidden="true"></div>
+  <div class="ambient-orb ambient-orb--2" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-mark">SP</span>
+        <span>Shreyash Potne</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="resume.html" class="nav-link active">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Curriculum Vitae</span>
+        <h1 class="reveal" style="--delay:80ms;">My Professional <span class="gradient-text">Resume</span></h1>
+        <p class="reveal" style="--delay:140ms;">Clean, structured, and print-ready. Click &ldquo;Download / Print PDF&rdquo; below to save a crisp copy directly from your browser.</p>
+      </div>
+    </section>
+
+    <section class="section section--compact">
+      <div class="container">
+        <div class="resume-toolbar reveal">
+          <span class="mono" style="font-size:0.85rem; color:var(--text-secondary);">Last updated: 2026 &bull; First Year Engineering</span>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <button class="btn btn-primary btn-sm" type="button" data-print-resume>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              Download / Print PDF
+            </button>
+            <a href="contact.html" class="btn btn-secondary btn-sm">Contact Details</a>
+          </div>
+        </div>
+
+        <article class="resume-sheet reveal reveal-scale" id="resume-sheet">
+          <!-- Resume Header -->
+          <div class="resume-header">
+            <img src="assets/images/profile.jpg" alt="Portrait of Shreyash Potne" class="resume-avatar">
+            <div>
+              <h2>Shreyash Potne</h2>
+              <div style="color:var(--accent-cyan); font-weight:500; font-size:1.02rem;">
+                First-Year Engineering Student &bull; Learning C &amp; Python
+              </div>
+              <div style="color:var(--text-secondary); font-size:0.94rem; margin-top:4px;">
+                D. Y. Patil Innovation and Engineering, Varale
+              </div>
+              <div class="resume-contact-line">
+                <a href="mailto:shreyashpotne@gmail.com">shreyashpotne@gmail.com</a>
+                <a href="https://github.com/shreyash-0311" target="_blank" rel="noopener">github.com/shreyash-0311</a>
+                <a href="https://www.linkedin.com/in/shreyash-potne-414727437" target="_blank" rel="noopener">linkedin.com/in/shreyash-potne-414727437</a>
+                <a href="https://www.instagram.com/shreyaxh.fr/?__pwa=1#" target="_blank" rel="noopener">@shreyaxh.fr</a>
+                <span>Varale, Maharashtra, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="resume-columns">
+            <!-- Left Main Column -->
+            <div>
+              <section class="resume-section">
+                <h3>Profile Summary</h3>
+                <p style="color:var(--text-secondary); font-size:0.95rem;">
+                  Dedicated and disciplined first-year engineering student at <strong>D. Y. Patil Innovation and Engineering, Varale</strong>.
+                  Actively building strong core foundations in <strong>C programming</strong> and <strong>Python</strong>, practicing logical problem solving every day, and developing clean academic mini-projects. Guided by hard work, curiosity, and consistency.
+                </p>
+              </section>
+
+              <section class="resume-section">
+                <h3>Education</h3>
+                <div class="resume-entry">
+                  <div class="resume-entry-top">
+                    <h4>Bachelor of Engineering / Technology (First Year)</h4>
+                    <span class="resume-date">2026 &ndash; Present</span>
+                  </div>
+                  <div class="resume-org">D. Y. Patil Innovation and Engineering, Varale</div>
+                  <ul>
+                    <li>Focusing on programming fundamentals, engineering mathematics, and analytical problem solving.</li>
+                    <li>Completing practical coding labs and building a consistent daily study routine.</li>
+                  </ul>
+                </div>
+
+                <div class="resume-entry">
+                  <div class="resume-entry-top">
+                    <h4>Higher Secondary Certificate (Class XII)</h4>
+                    <span class="resume-date">Completed</span>
+                  </div>
+                  <div class="resume-org">[Your School / Junior College Name]</div>
+                  <ul>
+                    <li>Science stream with Mathematics &amp; Physics. Replace with your board/percentage details.</li>
+                  </ul>
+                </div>
+              </section>
+
+              <section class="resume-section">
+                <h3>Academic &amp; Practice Projects</h3>
+                <div class="resume-entry">
+                  <div class="resume-entry-top">
+                    <h4>Student Grade Manager</h4>
+                    <span class="resume-date">C Language</span>
+                  </div>
+                  <ul>
+                    <li>Built a menu-driven program using structs, arrays, and functions to manage student marks and calculate grades.</li>
+                    <li>Implemented search-by-roll-number and formatted report generation.</li>
+                  </ul>
+                </div>
+
+                <div class="resume-entry">
+                  <div class="resume-entry-top">
+                    <h4>Habit &amp; Consistency Tracker</h4>
+                    <span class="resume-date">Python</span>
+                  </div>
+                  <ul>
+                    <li>Created a CLI tool using JSON file storage to track daily coding streaks and weekly consistency rates.</li>
+                  </ul>
+                </div>
+
+                <div class="resume-entry">
+                  <div class="resume-entry-top">
+                    <h4>Multi-Page Animated Portfolio Website</h4>
+                    <span class="resume-date">HTML, CSS, JS</span>
+                  </div>
+                  <ul>
+                    <li>Designed and coded a responsive 6-page portfolio with smooth scroll animations, dark/light themes, and a print-ready resume.</li>
+                  </ul>
+                </div>
+              </section>
+            </div>
+
+            <!-- Right Sidebar Column -->
+            <div>
+              <section class="resume-section">
+                <h3>Technical Skills</h3>
+                <div style="margin-bottom:14px;">
+                  <div style="font-size:0.86rem; font-weight:600; margin-bottom:7px;">Programming Languages</div>
+                  <div class="tags">
+                    <span class="tag">C Programming</span>
+                    <span class="tag tag--emerald">Python</span>
+                  </div>
+                </div>
+                <div style="margin-bottom:14px;">
+                  <div style="font-size:0.86rem; font-weight:600; margin-bottom:7px;">Web Basics</div>
+                  <div class="tags">
+                    <span class="tag tag--indigo">HTML5</span>
+                    <span class="tag tag--indigo">CSS3</span>
+                    <span class="tag tag--neutral">JavaScript (Basics)</span>
+                  </div>
+                </div>
+                <div>
+                  <div style="font-size:0.86rem; font-weight:600; margin-bottom:7px;">Developer Tools</div>
+                  <div class="tags">
+                    <span class="tag tag--neutral">VS Code</span>
+                    <span class="tag tag--neutral">GCC</span>
+                    <span class="tag tag--neutral">Git &amp; GitHub</span>
+                    <span class="tag tag--neutral">Terminal / CLI</span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="resume-section">
+                <h3>Core Strengths</h3>
+                <ul style="margin-left:18px; color:var(--text-secondary); font-size:0.92rem; display:grid; gap:7px;">
+                  <li>Consistent daily work ethic</li>
+                  <li>Logical &amp; structured thinking</li>
+                  <li>Fast self-learner</li>
+                  <li>Clear communication &amp; teamwork</li>
+                  <li>Attention to clean, readable code</li>
+                </ul>
+              </section>
+
+              <section class="resume-section">
+                <h3>Goals &amp; Certifications</h3>
+                <ul style="margin-left:18px; color:var(--text-secondary); font-size:0.92rem; display:grid; gap:7px;">
+                  <li>Complete C &amp; Python foundational mastery</li>
+                  <li>Start Data Structures &amp; Algorithms</li>
+                  <li>Publish weekly projects on GitHub</li>
+                  <li>Add NPTEL / Coursera certificates here as earned</li>
+                </ul>
+              </section>
+
+              <section class="resume-section">
+                <h3>Languages</h3>
+                <div class="tags">
+                  <span class="tag tag--neutral">English</span>
+                  <span class="tag tag--neutral">Hindi</span>
+                  <span class="tag tag--neutral">Marathi</span>
+                </div>
+              </section>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">SP</span>
+          <span>Shreyash Potne</span>
+        </a>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="projects.html">Projects</a>
+          <a href="resume.html">Resume</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Shreyash Potne &bull; D. Y. Patil Innovation and Engineering, Varale</span>
+        <span>Built with hard work, code &amp; consistency.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/owner-edit.js"></script>
+</body>
+</html>
